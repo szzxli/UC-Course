@@ -5,7 +5,7 @@
   "department": "Department of Computer Science and Engineering",
   "school": "Jacobs School of Engineering",
   "source_url": "https://catalog.ucsd.edu/curric/CSE-ug.html",
-  "checked": "2026-10-18",
+  "checked": "2026-11-24",
   "requirements": [
     {
       "id": "lower-cs",
@@ -22,10 +22,11 @@
         "CSE 8B",
         "MATH 109",
         "MATH 154",
+        "MATH 15A",
         "MATH 184",
         "MATH 31CH"
       ],
-      "note": "CSE 8B or CSE 11; CSE 15L or CSE 29; CSE 20 or MATH 31CH/109; CSE 21 or MATH 154/184",
+      "note": "CSE 8B or CSE 11; CSE 15L or CSE 29; CSE 20 or MATH 15A/31CH/109; CSE 21 or MATH 154/184",
       "options": [
         [
           "CSE 8B"
@@ -42,6 +43,7 @@
         [
           "CSE 20",
           "MATH 109",
+          "MATH 15A",
           "MATH 31CH"
         ],
         [
@@ -51,7 +53,7 @@
         ]
       ],
       "name_zh": "低年级 CS 核心",
-      "note_zh": "CSE 8B 或 CSE 11；CSE 15L 或 CSE 29；CSE 20 或 MATH 31CH/109；CSE 21 或 MATH 154/184"
+      "note_zh": "CSE 8B 或 CSE 11；CSE 15L 或 CSE 29；CSE 20 或 MATH 15A/31CH/109；CSE 21 或 MATH 154/184"
     },
     {
       "id": "lower-cs-extra",
@@ -211,8 +213,16 @@
         "COGS 108",
         "COGS 109",
         "COGS 118A",
+        "COGS 118B",
         "COGS 118C",
         "COGS 120",
+        "COGS 121",
+        "COGS 122",
+        "COGS 123",
+        "COGS 124",
+        "COGS 125",
+        "COGS 126",
+        "COGS 127",
         "COGS 181",
         "COGS 185",
         "COGS 187A",
