@@ -5,7 +5,8 @@
  "department": "Department of Psychology",
  "school": "Division of Social Sciences",
  "source_url": "https://catalog.ucsd.edu/curric/PSYC-ug.html",
- "checked": "2026-10-23",
+ "checked": "2026-12-16",
+ "notes": "Major regulations (UCSD General Catalog, Psychology B.A.): all courses taken for the major must be letter-graded and completed with a C- or better, except PSYC 195P and AIP 197 (P/NP only) and the lower-division natural science, formal skills, computer programming, and research methods courses; a course may only fulfill one major course requirement; graduate seminars (2XX) are excluded from credit toward the major; a maximum of three upper-division psychology courses may be taken outside UC San Diego; a GPA of at least 2.0 in upper-division major courses is required for graduation. Effective Fall 2026: students entering UC San Diego in Fall 2026 or later must follow the Fall 2026 major requirements (pre-Fall 2026 Psychology B.A. allowed D grades to count toward major requirements); continuing students remain under their existing catalog year unless they switch to a Fall 2026 major. Lower-division 24 units; upper-division 48 units. Source: UCSD General Catalog (catalog.ucsd.edu/curric/PSYC-ug.html) and Department of Psychology, Curriculum Updates Effective Fall 2026 (psychology.ucsd.edu), checked 2026-12-16. Note: the department's Fall 2026 B.A. page also lists BILD 62 as a computer programming option (VAC message to Psych Advising required); the General Catalog B.A. section does not list BILD 62, so it is not encoded here pending catalog confirmation.",
  "requirements": [
   {
    "id": "lower-natsci",
