@@ -31,7 +31,7 @@
   "major": "Psychology",
   "degree": "B.A.",
   "file": "uci-psychology.json",
-  "requirement_count": 4,
+  "requirement_count": 11,
   "major_zh": "心理学",
   "major_tw": "心理學"
  },
@@ -214,5 +214,14 @@
   "requirement_count": 8,
   "major_zh": "实验心理学",
   "major_tw": "實驗心理學"
+ },
+ {
+  "campus": "UCSD",
+  "major": "Psychology with a Specialization in Clinical Psychology",
+  "degree": "B.S.",
+  "file": "ucsd-clinical-psychology-bs.json",
+  "requirement_count": 10,
+  "major_zh": "心理学（临床心理学方向）",
+  "major_tw": "心理學（臨床心理學方向）"
  }
 ]

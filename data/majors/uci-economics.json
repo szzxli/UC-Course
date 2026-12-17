@@ -5,7 +5,7 @@
  "department": "Department of Economics",
  "school": "School of Social Sciences",
  "source_url": "https://catalogue.uci.edu/schoolofsocialsciences/departmentofeconomics/economics_ba/",
- "checked": "2026-10-18",
+ "checked": "2026-12-17",
  "requirements": [
   {
    "id": "A",
@@ -18,7 +18,9 @@
     "MATH 2A",
     "MATH 2B"
    ],
-   "name_zh": "A. 低年级必修"
+   "name_zh": "A. 低年级必修",
+   "note": "ECON 15 must be taken at UC Irvine",
+   "note_zh": "ECON 15 须在 UCI 修读"
   },
   {
    "id": "B",

@@ -5,7 +5,7 @@
  "department": "Department of Psychology",
  "school": "School of Social Ecology",
  "source_url": "https://catalogue.uci.edu/schoolofsocialecology/departmentofpsychology/psychology_ba/",
- "checked": "2026-10-18",
+ "checked": "2026-12-17",
  "requirements": [
   {
    "id": "A",
@@ -171,7 +171,222 @@
    "note": "From C-1 specialty areas or PSY 100, PSY 190A-193Z, PSY 196, SOCECOL 190/H190A/H190W",
    "name_zh": "C-2. 另选三门高年级课",
    "note_zh": "来自 C-1 的专业领域，或 PSY 100、PSY 190A-193Z、PSY 196、SOCECOL 190/H190A/H190W"
+  },
+  {
+   "id": "school-A1",
+   "name": "School Requirement A1: Criminology, Law and Society intro",
+   "name_zh": "学院要求 A1：犯罪学、法律与社会入门",
+   "type": "required",
+   "courses": [
+    "CRM/LAW C7"
+   ],
+   "note": "School of Social Ecology requirement A (three intro courses total, one per discipline)",
+   "note_zh": "社会生态学院要求 A（三个学科各一门入门课，共三门）"
+  },
+  {
+   "id": "school-A2",
+   "name": "School Requirement A2: Psychology intro (select one)",
+   "name_zh": "学院要求 A2：心理学入门（选一门）",
+   "type": "elective",
+   "count": 1,
+   "courses": [
+    "PSY 9",
+    "PSY 21",
+    "PSY 22"
+   ],
+   "note": "PSY 21 or PSY 22 taken for department requirement A also satisfies this school requirement",
+   "note_zh": "为系里 A 项所修的 PSY 21 或 PSY 22 同时满足本学院要求"
+  },
+  {
+   "id": "school-A3",
+   "name": "School Requirement A3: Urban Planning and Public Policy intro (select one)",
+   "name_zh": "学院要求 A3：城市规划与公共政策入门（选一门）",
+   "type": "elective",
+   "count": 1,
+   "courses": [
+    "UPPP 4",
+    "UPPP 5",
+    "UPPP 8"
+   ]
+  },
+  {
+   "id": "school-B1",
+   "name": "School Requirement B1: Research Design",
+   "name_zh": "学院要求 B1：研究设计",
+   "type": "required",
+   "courses": [
+    "SOCECOL 10"
+   ],
+   "note": "Approved alternative: EDUC 10",
+   "note_zh": "批准替代课：EDUC 10",
+   "options": [
+    [
+     "SOCECOL 10"
+    ],
+    [
+     "EDUC 10"
+    ]
+   ]
+  },
+  {
+   "id": "school-B2",
+   "name": "School Requirement B2: Statistical Analysis",
+   "name_zh": "学院要求 B2：统计分析",
+   "type": "required",
+   "courses": [
+    "SOCECOL 13"
+   ],
+   "note": "Approved alternatives for SOCECOL 13: EDUC 15, STATS 7, STATS 8, STATS 67, ENGRCEE 11, MGMT 7, PUBHLTH 7B, ANTHRO 10C, ECON 15B, COGS 10C, SOC SCI 10C, SOCIOL 10C",
+   "note_zh": "SOCECOL 13 的批准替代课：EDUC 15、STATS 7、STATS 8、STATS 67、ENGRCEE 11、MGMT 7、PUBHLTH 7B、ANTHRO 10C、ECON 15B、COGS 10C、SOC SCI 10C、SOCIOL 10C",
+   "options": [
+    [
+     "SOCECOL 13"
+    ],
+    [
+     "EDUC 15"
+    ],
+    [
+     "STATS 7"
+    ],
+    [
+     "STATS 8"
+    ],
+    [
+     "STATS 67"
+    ],
+    [
+     "ENGRCEE 11"
+    ],
+    [
+     "MGMT 7"
+    ],
+    [
+     "PUBHLTH 7B"
+    ],
+    [
+     "ANTHRO 10C"
+    ],
+    [
+     "ECON 15B"
+    ],
+    [
+     "COGS 10C"
+    ],
+    [
+     "SOC SCI 10C"
+    ],
+    [
+     "SOCIOL 10C"
+    ]
+   ]
+  },
+  {
+   "id": "school-C",
+   "name": "School Requirement C: Field Study (minimum 4 units / 80 hours)",
+   "name_zh": "学院要求 C：实地实习（至少 4 学分 / 80 小时）",
+   "type": "elective",
+   "count": 1,
+   "courses": [
+    "SOCECOL 195",
+    "SOCECOL 195W",
+    "SOCECOL 195B",
+    "SOCECOL 195CW",
+    "SOCECOL 104W",
+    "SOCECOL 106W",
+    "PUBHLTH 195W"
+   ],
+   "note": "May also be fulfilled through the UC Washington, D.C. (UCDC) Academic Internship Program (4-8 units of UCDC 170 plus 4 units of UCDC 180) or the UC Center Sacramento Academic Internship Program (specific coursework required; see Field Study website)",
+   "note_zh": "也可通过 UC 华盛顿特区（UCDC）学术实习项目（UCDC 170 修 4-8 学分加 UCDC 180 修 4 学分）或 UC 萨克拉门托中心学术实习项目满足（有特定课程要求，见 Field Study 网站）"
+  },
+  {
+   "id": "school-D",
+   "name": "School Requirement D: SOCECOL 1 or one additional upper-division course",
+   "name_zh": "学院要求 D：SOCECOL 1 或一门额外高年级课",
+   "type": "elective",
+   "count": 1,
+   "courses": [
+    "SOCECOL 1",
+    "PSY 100",
+    "PSY 110D",
+    "PSY 111D",
+    "PSY 112D",
+    "PSY 114D",
+    "PSY 115D",
+    "PSY 116D",
+    "PSY 118D",
+    "PSY 121D",
+    "PSY 122D",
+    "PSY 123D",
+    "PSY 126D",
+    "PSY 127D",
+    "PSY 136H",
+    "PSY 137H",
+    "PSY 138H",
+    "PSY 139H",
+    "PSY 140H",
+    "PSY 141H",
+    "PSY 143H",
+    "PSY 144H",
+    "PSY 150C",
+    "PSY 152C",
+    "PSY 153C",
+    "PSY 154C",
+    "PSY 155C",
+    "PSY 156C",
+    "PSY 159C",
+    "PSY 160C",
+    "PSY 161C",
+    "PSY 162C",
+    "PSY 163C",
+    "PSY 164C",
+    "PSY 166C",
+    "PSY 167C",
+    "PSY 168C",
+    "PSY 169C",
+    "PSY 171S",
+    "PSY 173S",
+    "PSY 174S",
+    "PSY 176S",
+    "PSY 178S",
+    "PSY 179S",
+    "PSY 180S",
+    "PSY 181S",
+    "PSY 182S",
+    "PSY 183S",
+    "PSY 184S",
+    "PSY 185S",
+    "PSY 186S",
+    "PSY 188S",
+    "PSY 189S",
+    "PSY 190",
+    "PSY 192P",
+    "PSY 192Q",
+    "PSY 192R",
+    "PSY 192S",
+    "PSY 192T",
+    "PSY 192U",
+    "PSY 192V",
+    "PSY 192X",
+    "PSY 193B",
+    "PSY 193C",
+    "PSY 193E",
+    "PSY 193F",
+    "PSY 193G",
+    "PSY 196",
+    "SOCECOL 190",
+    "SOCECOL H190A",
+    "SOCECOL H190W",
+    "SOCECOL 195",
+    "SOCECOL 195W",
+    "SOCECOL 195B",
+    "SOCECOL 195CW",
+    "SOCECOL 104W",
+    "SOCECOL 106W"
+   ],
+   "note": "The additional upper-division course (four units) may be any CRM/LAW, PSY, or UPPP course numbered 100-196, or an additional four units of SOCECOL 195 / 195W / 195B / 195CW / 104W / 106W; SOCECOL 198 and 199 may not be used. Courses list enumerates SOCECOL 1, the PSY upper-division courses in C-1/C-2, and the field-study courses; CRM/LAW and UPPP 100-196 courses also qualify per the range above. New Psychology majors (Fall 2026 intro series PSY 21-22) complete this additional upper-division course for school requirements, so the total number of courses stays the same",
+   "note_zh": "额外高年级课（4 学分）可选 CRM/LAW、PSY、UPPP 编号 100-196 的任意课程，或额外 4 学分 SOCECOL 195 / 195W / 195B / 195CW / 104W / 106W；SOCECOL 198 与 199 不可计入。课程清单列 SOCECOL 1、C-1/C-2 的 PSY 高年级课与实地实习课；CRM/LAW 与 UPPP 100-196 课程按上述号段同样合格。Fall 2026 新入门系列（PSY 21-22）的心理学新生以此门额外高年级课满足学院要求，专业总门数不变"
   }
  ],
- "file": "uci-psychology.json"
+ "file": "uci-psychology.json",
+ "notes": "Department requirements A-C plus School of Social Ecology requirements A-D (UCI General Catalogue 2026-27, School of Social Ecology section). Grade requirement: a minimum grade average of at least C (2.0) is required overall, in all courses required for the major program including the School requirements, and in the upper-division courses required for the major. Starting Fall 2026 the introductory series is PSY 21 and PSY 22 (PSCI 11A-C no longer offered; all other PSCI courses are now PSY courses); new Psychology majors complete one additional upper-division course for school requirements (School Requirement D), so the total number of courses for the major stays the same. Sources: catalogue.uci.edu Psychology B.A. and School of Social Ecology 2026-27 sections; Social Ecology Undergraduate Affairs, New Introductory Courses for the Psychology B.A. Major (students.soceco.uci.edu), checked 2026-12-17."
 }

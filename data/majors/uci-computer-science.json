@@ -5,7 +5,7 @@
  "department": "Department of Computer Science",
  "school": "Donald Bren School of Information and Computer Sciences",
  "source_url": "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/departmentofcomputerscience/computerscience_bs/",
- "checked": "2026-10-18",
+ "checked": "2026-12-17",
  "requirements": [
   {
    "id": "lower-A",
@@ -99,9 +99,9 @@
     "COMPSCI 184A"
    ],
    "count": 4,
-   "note": "FA1 Vision/Graphics; FA2 Info Mgmt; FA3 Networks/Security; FA4 Systems; FA5 Arch; FA6 Algorithms; FA7 AI/ML",
+   "note": "FA1 Vision/Graphics; FA2 Info Mgmt; FA3 Networks/Security; FA4 Systems; FA5 Arch; FA6 Algorithms; FA7 AI/ML. Courses used in one upper-division section may not apply to another, except COMPSCI 145, which may apply to both B and D",
    "name_zh": "高年级 B：灵活核心（4 门，至少覆盖 4 个不同方向）",
-   "note_zh": "方向：FA1 视觉/图形；FA2 信息管理；FA3 网络/安全；FA4 系统；FA5 体系结构；FA6 算法；FA7 人工智能/机器学习"
+   "note_zh": "方向：FA1 视觉/图形；FA2 信息管理；FA3 网络/安全；FA4 系统；FA5 体系结构；FA6 算法；FA7 人工智能/机器学习。高年级各节课程不得重复计入，唯 COMPSCI 145 可同时计入 B 与 D"
   },
   {
    "id": "upper-C",
@@ -202,7 +202,9 @@
     "SWE 117"
    ],
    "count": 2,
-   "name_zh": "高年级 D：项目课（2 门）"
+   "name_zh": "高年级 D：项目课（2 门）",
+   "note": "Students must complete and pass both COMPSCI 180A and COMPSCI 180B for course credit. The ICS 2026-27 degree sheet also lists COMPSCI 113 (Computer Game Development) as a project course; the 2026-27 Catalogue course list does not show COMPSCI 113, so it is not encoded here pending ICS confirmation",
+   "note_zh": "COMPSCI 180A 与 180B 须两门都完成并通过才给学分。ICS 2026-27 学位要求表另将 COMPSCI 113（Computer Game Development）列为项目课；2026-27 目录课程清单未见 COMPSCI 113，待 ICS 确认前不编码"
   }
  ],
  "file": "uci-computer-science.json"
