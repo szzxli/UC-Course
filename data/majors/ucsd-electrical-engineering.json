@@ -5,7 +5,7 @@
  "department": "Department of Electrical and Computer Engineering",
  "school": "Jacobs School of Engineering",
  "source_url": "https://catalog.ucsd.edu/curric/ECE-ug.html",
- "checked": "2026-10-18",
+ "checked": "2026-12-18",
  "requirements": [
   {
    "id": "lower-ee",
@@ -147,9 +147,9 @@
     "ECE 161A"
    ],
    "count": 11,
-   "note": "All breadth + all 6 depth courses required",
+   "note": "All breadth + all 6 depth courses required. In 2026-27, ECE 157A and ECE 159 are not offered: replace ECE 157A with ECE 158B, and ECE 159 with any upper-division ECE course not already used toward the major; contact the department through the VAC to have the substitution applied to the degree audit (ECE undergraduate enrollment updates, checked 2026-12-18)",
    "name_zh": "深度方向：通信系统（须选一个方向）",
-   "note_zh": "广度课全修 + 6 门深度课全修"
+   "note_zh": "广度课全修 + 6 门深度课全修。2026-27 学年 ECE 157A 与 ECE 159 不开课：157A 以 ECE 158B 替代，159 以任一门未计入专业的 ECE 高年级课替代；经 VAC 联系系里将替代计入学位审核（ECE 本科选课更新页，2026-12-18 核对）"
   },
   {
    "id": "depth-computer-system-design",
@@ -298,9 +298,9 @@
     "ECE 161C"
    ],
    "count": 8,
-   "note": "All breadth + all 4 depth courses required",
+   "note": "All breadth + all 4 depth courses required. In 2026-27, ECE 161C is not offered: replace it with ECE 172A; contact the department through the VAC to have the substitution applied to the degree audit (ECE undergraduate enrollment updates, checked 2026-12-18)",
    "name_zh": "深度方向：信号与图像处理（须选一个方向）",
-   "note_zh": "广度课全修 + 4 门深度课全修"
+   "note_zh": "广度课全修 + 4 门深度课全修。2026-27 学年 ECE 161C 不开课：以 ECE 172A 替代；经 VAC 联系系里将替代计入学位审核（ECE 本科选课更新页，2026-12-18 核对）"
   }
  ],
  "notes": "Photonics depth courses beyond ECE 182/183 partially listed on page; technical electives are advisor-approved open pools.",
