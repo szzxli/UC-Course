@@ -5,7 +5,7 @@
   "department": "Department of Computer Science",
   "school": "College of Engineering",
   "source_url": "https://catalog.ucsb.edu/programs/BSCMPSC",
-  "checked": "2026-10-23",
+  "checked": "2026-12-20",
   "requirements": [
     {
       "id": "computer-science-courses",
@@ -84,6 +84,7 @@
         "CMPSC 176C",
         "CMPSC 177",
         "CMPSC 178",
+        "CMPSC 179P",
         "CMPSC 180",
         "CMPSC 181",
         "CMPSC 184",
@@ -307,5 +308,6 @@
       "name_zh": "科学选修 — 清单 B",
       "note_zh": "至少 12 学分；批准课程清单见计算机科学系"
     }
-  ]
+  ],
+  "notes": "Fall 2026 curriculum changes (UCSB Department of Computer Science, curriculum-change memo approved by the CS Undergraduate Curriculum Committee 2025-11-21, effective Fall 2026): CMPSC 40 replaced by CMPSC 41 and CMPSC 42 in major preparation, and CMPSC 179P (Introduction to Robotics: Planning and Kinematics, crosslisted with ECE/ME 179P) added to Major Field Electives. Major preparation and elective list checked against the UCSB General Catalog program page (catalog.ucsb.edu/programs/BSCMPSC) and the department memo, 2026-12-20."
 }
