@@ -1,0 +1,357 @@
+{
+  "campus": "UCSD",
+  "major": "Business Psychology",
+  "degree": "B.S.",
+  "department": "Department of Psychology",
+  "school": "Division of Social Sciences",
+  "source_url": "https://catalog.ucsd.edu/curric/PSYC-ug.html",
+  "checked": "2026-12-20",
+  "file": "ucsd-business-psychology.json",
+  "notes": "Continuing major under the Fall 2026 Psychology curriculum (PSYC-BS-009; PC35); the BS in business psychology develops skills to understand and apply psychological principles to personal, social, and organizational issues, and students may choose to complete a twelve-unit concentration in marketing, STEM, or operations. Students entering UC San Diego in Fall 2026 or later must follow the Fall 2026 major requirements; continuing students remain under their existing catalog year unless they switch. Major regulations: all courses taken for the major must be letter-graded and completed with a C- or better, except PSYC 99, PSYC 195P, PSYC 199, and AIP 197 (P/NP only) and the lower-division natural science, formal skills, computer programming, and research methods courses; a course may only fulfill one major course requirement; graduate seminars (2XX) are excluded; a maximum of three upper-division courses toward the major may be taken outside UC San Diego; a GPA of at least 2.0 in upper-division major courses is required for graduation. Lower-division 40 units, research requirement 8 units, upper-division 44 units. Source: UCSD General Catalog, Bachelor of Science in Business Psychology section (catalog.ucsd.edu/curric/PSYC-ug.html) and Department of Psychology, Business Psychology B.S. effective Fall 2026 (psychology.ucsd.edu), checked 2026-12-20. Note: the department Fall 2026 page also lists BILD 62 as a computer programming option (VAC message to Psych Advising required), R-suffixed variants of MGT 127/128/171/172 among the business courses, and PSYC 120, 129, 130, 152, 157, 173 among the Business PSYC electives; the General Catalog does not list these, so they are not encoded here pending catalog confirmation.",
+  "requirements": [
+    {
+      "id": "lower-natsci",
+      "name": "Lower-division: three Natural Science courses",
+      "name_zh": "低年级：三门自然科学课",
+      "type": "elective",
+      "count": 3,
+      "courses": [
+        "BILD 1",
+        "BILD 2",
+        "BILD 3",
+        "BILD 10",
+        "BILD 12",
+        "BILD 20",
+        "BILD 26",
+        "CHEM 4",
+        "CHEM 6A",
+        "CHEM 6B",
+        "CHEM 6C",
+        "CHEM 11",
+        "CHEM 12",
+        "CHEM 13",
+        "COGS 17",
+        "PHYS 1A",
+        "PHYS 1B",
+        "PHYS 1C",
+        "PHYS 2A",
+        "PHYS 2B",
+        "PHYS 2C",
+        "PHYS 10",
+        "PHYS 11",
+        "PSYC 2"
+      ],
+      "note": "Only one of BILD 12 / COGS 17 / PSYC 2 may count; only one of CHEM 4 / CHEM 11; BILD 22 is not accepted",
+      "note_zh": "BILD 12 / COGS 17 / PSYC 2 只能计一门；CHEM 4 / CHEM 11 只能计一门；BILD 22 不接受"
+    },
+    {
+      "id": "lower-formal",
+      "name": "Lower-division: two Formal Skills courses",
+      "name_zh": "低年级：两门形式技能课",
+      "type": "elective",
+      "count": 2,
+      "courses": [
+        "MATH 10A",
+        "MATH 20A",
+        "MATH 10B",
+        "MATH 20B",
+        "MATH 18",
+        "PHIL 10",
+        "PHIL 12"
+      ],
+      "note": "One course must be a mathematics course (MATH 10A or 20A, MATH 10B or 20B, or MATH 18); the second is chosen from the same list (MATH 10A/20A, MATH 10B/20B, MATH 18, PHIL 10, PHIL 12) and must not already have been completed",
+      "note_zh": "其中一门须为数学课（MATH 10A 或 20A、MATH 10B 或 20B、或 MATH 18）；第二门从同一清单（MATH 10A/20A、MATH 10B/20B、MATH 18、PHIL 10、PHIL 12）中选且不得与已修课程重复"
+    },
+    {
+      "id": "lower-prog",
+      "name": "Lower-division: one Computer Programming course",
+      "name_zh": "低年级：一门编程课",
+      "type": "elective",
+      "count": 1,
+      "courses": [
+        "COGS 18",
+        "CSE 6R",
+        "CSE 8A",
+        "CSE 8B",
+        "CSE 11",
+        "CSE 12",
+        "CSS 1",
+        "DSC 10",
+        "ECE 15",
+        "MAE 5",
+        "MAE 8"
+      ],
+      "note": "COGS 18 / CSS 1 / ECE 15 / MAE 8 preferred for research careers",
+      "note_zh": "走科研方向推荐 COGS 18 / CSS 1 / ECE 15 / MAE 8"
+    },
+    {
+      "id": "lower-stats",
+      "name": "Lower-division: one Statistics course",
+      "name_zh": "低年级：一门统计课",
+      "type": "elective",
+      "count": 1,
+      "courses": [
+        "PSYC 60",
+        "MGT 3",
+        "BENG 100",
+        "BIEB 100",
+        "COGS 14B",
+        "ECON 120A",
+        "MATH 11",
+        "MATH 181A",
+        "MATH 183",
+        "MATH 186"
+      ],
+      "note": "PSYC 60 preferred; statistics course must be taken for a letter grade",
+      "note_zh": "推荐 PSYC 60；统计课必须以字母成绩修读"
+    },
+    {
+      "id": "lower-methods",
+      "name": "Lower-division: one Research Methods course",
+      "name_zh": "低年级：一门研究方法课",
+      "type": "required",
+      "courses": [
+        "PSYC 70",
+        "COGS 14A"
+      ],
+      "options": [
+        [
+          "PSYC 70"
+        ],
+        [
+          "COGS 14A"
+        ]
+      ],
+      "note": "PSYC 70 preferred",
+      "note_zh": "推荐 PSYC 70"
+    },
+    {
+      "id": "lower-business",
+      "name": "Lower-division: two Business Fundamentals courses",
+      "name_zh": "低年级：两门商业基础课",
+      "type": "required",
+      "courses": [
+        "MGT 16",
+        "MGT 18"
+      ],
+      "note": "Business Fundamentals courses must be taken for a letter grade",
+      "note_zh": "商业基础课必须以字母成绩修读"
+    },
+    {
+      "id": "research",
+      "name": "Research requirement: two research experience courses (one pair option)",
+      "name_zh": "研究要求：两门研究经历课（选一组配对）",
+      "type": "required",
+      "courses": [
+        "MGT 52",
+        "MGT 151A",
+        "MGT 151R",
+        "MGT 153",
+        "MGT 199",
+        "PSYC 194A",
+        "PSYC 194B",
+        "PSYC 194C",
+        "PSYC 199"
+      ],
+      "options": [
+        [
+          "MGT 52",
+          "MGT 151R"
+        ],
+        [
+          "MGT 52",
+          "MGT 151A"
+        ],
+        [
+          "MGT 52",
+          "MGT 153"
+        ],
+        [
+          "PSYC 199",
+          "PSYC 199"
+        ],
+        [
+          "MGT 199",
+          "MGT 199"
+        ],
+        [
+          "PSYC 199",
+          "MGT 199"
+        ],
+        [
+          "PSYC 194A",
+          "PSYC 194B",
+          "PSYC 194C"
+        ]
+      ],
+      "note": "Choose one pair option (8 units). If the research requirement is fully satisfied by MGT 199 and/or PSYC 199, the independent research must culminate in a research paper approved by the faculty adviser and submitted to the Psychology Student Affairs Office; the MGT 52 + MGT 151A/151R pairs require a Virtual Advising Center (VAC) message after final grades post",
+      "note_zh": "选一组配对（共 8 学分）。若完全以 MGT 199 和/或 PSYC 199 满足研究要求，独立研究须形成经指导教师批准的研究论文并提交心理学学生事务办公室；MGT 52 + MGT 151A/151R 配对须在成绩公布后发 VAC 消息申请计入学位审核"
+    },
+    {
+      "id": "upper-core-business",
+      "name": "Upper-division: two Psychology core courses in Business Psychology",
+      "name_zh": "高年级：两门商业心理学核心课",
+      "type": "required",
+      "courses": [
+        "PSYC 104",
+        "PSYC 105"
+      ]
+    },
+    {
+      "id": "upper-core-additional",
+      "name": "Upper-division: two additional Psychology core courses",
+      "name_zh": "高年级：两门附加心理学核心课",
+      "type": "elective",
+      "count": 2,
+      "courses": [
+        "PSYC 100",
+        "PSYC 101",
+        "PSYC 102",
+        "PSYC 106",
+        "PSYC 108"
+      ]
+    },
+    {
+      "id": "upper-business-mgt",
+      "name": "Upper-division: twelve units of Business (MGT) courses",
+      "name_zh": "高年级：12 学分商业（MGT）课",
+      "type": "elective",
+      "count": 3,
+      "courses": [
+        "MGT 100",
+        "MGT 102",
+        "MGT 103",
+        "MGT 105",
+        "MGT 106",
+        "MGT 107",
+        "MGT 108R",
+        "MGT 109",
+        "MGT 117",
+        "MGT 121A",
+        "MGT 121B",
+        "MGT 127",
+        "MGT 128",
+        "MGT 129",
+        "MGT 154",
+        "MGT 160",
+        "MGT 162",
+        "MGT 164",
+        "MGT 167",
+        "MGT 171",
+        "MGT 172",
+        "MGT 173",
+        "MGT 174",
+        "MGT 175",
+        "MGT 176"
+      ],
+      "note": "Twelve units total (three to four courses): MGT 129 and MGT 162 are two-unit courses, so four courses may be needed. MGT 129 counts only for the topics Interpersonal Communication at Work and Developing an Entrepreneurial Workforce. Courses within one functional area form a concentration in marketing, STEM, or operations",
+      "note_zh": "共 12 学分（三至四门课）：MGT 129 与 MGT 162 为 2 学分课，可能需要修四门。MGT 129 仅限「职场人际沟通」与「培养创业型员工」两个专题计入。同一功能领域的课程可组成市场营销、STEM 或运营方向的 concentration"
+    },
+    {
+      "id": "upper-business-elect",
+      "name": "Upper-division: three Business PSYC electives",
+      "name_zh": "高年级：三门商业心理学选修课",
+      "type": "elective",
+      "count": 3,
+      "courses": [
+        "PSYC 137",
+        "PSYC 143",
+        "PSYC 147",
+        "PSYC 148",
+        "PSYC 151",
+        "PSYC 153",
+        "PSYC 154",
+        "PSYC 158",
+        "PSYC 161",
+        "PSYC 162",
+        "PSYC 176",
+        "PSYC 178",
+        "PSYC 184",
+        "PSYC 187"
+      ],
+      "note": "At least one of PSYC 148, PSYC 151, or PSYC 178 must be chosen",
+      "note_zh": "须至少选 PSYC 148、PSYC 151、PSYC 178 中的一门"
+    },
+    {
+      "id": "upper-elect",
+      "name": "Upper-division: one open Psychology elective",
+      "name_zh": "高年级：一门心理学开放选修课",
+      "type": "elective",
+      "count": 1,
+      "courses": [
+        "PSYC 100",
+        "PSYC 101",
+        "PSYC 102",
+        "PSYC 104",
+        "PSYC 105",
+        "PSYC 106",
+        "PSYC 108",
+        "PSYC 110",
+        "PSYC 111A",
+        "PSYC 111B",
+        "PSYC 122",
+        "PSYC 124",
+        "PSYC 125",
+        "PSYC 126",
+        "PSYC 127",
+        "PSYC 131",
+        "PSYC 132",
+        "PSYC 133",
+        "PSYC 133R",
+        "PSYC 134",
+        "PSYC 135",
+        "PSYC 136",
+        "PSYC 137",
+        "PSYC 138",
+        "PSYC 141",
+        "PSYC 142",
+        "PSYC 143",
+        "PSYC 144",
+        "PSYC 145",
+        "PSYC 146",
+        "PSYC 147",
+        "PSYC 148",
+        "PSYC 149",
+        "PSYC 150",
+        "PSYC 151",
+        "PSYC 153",
+        "PSYC 154",
+        "PSYC 155",
+        "PSYC 156",
+        "PSYC 158",
+        "PSYC 160",
+        "PSYC 161",
+        "PSYC 162",
+        "PSYC 164",
+        "PSYC 166",
+        "PSYC 167",
+        "PSYC 168",
+        "PSYC 169",
+        "PSYC 171",
+        "PSYC 172",
+        "PSYC 174",
+        "PSYC 175",
+        "PSYC 176",
+        "PSYC 178",
+        "PSYC 179",
+        "PSYC 180",
+        "PSYC 181",
+        "PSYC 182",
+        "PSYC 184",
+        "PSYC 185",
+        "PSYC 186",
+        "PSYC 187",
+        "PSYC 188",
+        "PSYC 189",
+        "PSYC 190",
+        "PSYC 191",
+        "PSYC 192",
+        "PSYC 193",
+        "PSYC 193L",
+        "PSYC 195P"
+      ],
+      "note": "PSYC 100-111, 122-193, or PSYC 195P (four units). One four-unit PSYC 195P and/or AIP 197 may count toward the upper-division psychology elective requirement with preapproval from the Psychology Advising Office",
+      "note_zh": "PSYC 100–111、122–193，或 PSYC 195P（4 学分）。经心理学咨询办公室预先批准，一门 4 学分 PSYC 195P 和/或 AIP 197 可计入高年级心理学选修要求"
+    }
+  ]
+}
