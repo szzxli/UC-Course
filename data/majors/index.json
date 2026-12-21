@@ -241,5 +241,23 @@
     "requirement_count": 9,
     "major_zh": "认知与行为神经科学",
     "major_tw": "認知與行為神經科學"
+  },
+  {
+    "campus": "UCSD",
+    "major": "Data Science",
+    "degree": "B.S.",
+    "file": "ucsd-data-science.json",
+    "requirement_count": 11,
+    "major_zh": "数据科学",
+    "major_tw": "資料科學"
+  },
+  {
+    "campus": "UCSD",
+    "major": "Business Data Science",
+    "degree": "B.S.",
+    "file": "ucsd-business-data-science.json",
+    "requirement_count": 10,
+    "major_zh": "商业数据科学",
+    "major_tw": "商業資料科學"
   }
 ]

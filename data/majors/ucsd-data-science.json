@@ -1,0 +1,310 @@
+{
+  "campus": "UCSD",
+  "major": "Data Science",
+  "degree": "B.S.",
+  "department": "Halıcıoğlu Data Science Institute (HDSI)",
+  "school": "Halıcıoğlu School of Data Science and Computing",
+  "source_url": "https://catalog.ucsd.edu/curric/DSC-ug.html",
+  "checked": "2026-12-21",
+  "file": "ucsd-data-science.json",
+  "notes": "Selective major (DSC-BS-001). The major consists of 112 units: 52 lower-division (data science 28, mathematics 16, subject domain 8) and 60 upper-division (core 32, senior project 8, electives 20). All courses must be taken for a letter grade and passed with a minimum grade of C- (upper-division courses offered Pass/Not Pass only are excepted); per HDSI, a maximum of 12 units of courses offered with only a P/NP grade option may be taken. R versions of the listed courses may be substituted. Transfer students must indicate the major on the UC application; students admitted to UC San Diego in fall 2025 or later may not apply to selective majors in the summer cycle after their first year. Required transfer preparation: MATH 18, MATH 20A, MATH 20B, MATH 20C, and a minimum of one programming course in Java, C, C++, or Python (courses articulating to DSC 20, DSC 30, CSE 8A-B, or CSE 11 are recommended). Continuing-student screening courses: MATH 18 or MATH 31AH, MATH 20C or MATH 31BH, and DSC 10. Per HDSI, transfer students need a minimum of eight quarters and should complete DSC 30 and DSC 40A before their second year. The major may not be combined with CSE/ECE majors (CSE-BS-001/002/003/004, ECE-BS-001), Business Data Science (DSC-BS-002), the Computer Science minor, or the Data Science minor. HDSI has announced that the DSC 40B/R prerequisite moves from DSC 100 to DSC 102 (TEA requests approved in the interim; not yet reflected in TSS when checked). Source: UCSD General Catalog, Data Science major section (catalog.ucsd.edu/curric/DSC-ug.html) and HDSI, Data Science Major Requirements (datascience.ucsd.edu/current-students/major-requirements/), checked 2026-12-21.",
+  "requirements": [
+    {
+      "id": "lower-dsc",
+      "name": "Lower-division: Data Science (28 units)",
+      "name_zh": "低年级：数据科学（28 学分）",
+      "type": "required",
+      "courses": [
+        "COGS 9",
+        "DSC 10",
+        "DSC 20",
+        "DSC 30",
+        "DSC 40A",
+        "DSC 40B",
+        "DSC 80"
+      ],
+      "note": "Catalog lists DSC 10/R, 20/R, 30/R, 40A/R, 40B/R, 80/R; R versions may be substituted",
+      "note_zh": "目录写作 DSC 10/R、20/R、30/R、40A/R、40B/R、80/R；可用 R 版替代"
+    },
+    {
+      "id": "lower-math",
+      "name": "Lower-division: Mathematics (16 units)",
+      "name_zh": "低年级：数学（16 学分）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "MATH 18",
+          "MATH 20A",
+          "MATH 20B",
+          "MATH 20C"
+        ],
+        [
+          "MATH 18",
+          "MATH 20A",
+          "MATH 20B",
+          "MATH 31BH"
+        ],
+        [
+          "MATH 31AH",
+          "MATH 20A",
+          "MATH 20B",
+          "MATH 20C"
+        ],
+        [
+          "MATH 31AH",
+          "MATH 20A",
+          "MATH 20B",
+          "MATH 31BH"
+        ]
+      ],
+      "note": "MATH 18 or MATH 31AH; MATH 20A; MATH 20B; MATH 20C or MATH 31BH",
+      "note_zh": "MATH 18 或 MATH 31AH；MATH 20A；MATH 20B；MATH 20C 或 MATH 31BH"
+    },
+    {
+      "id": "lower-domain",
+      "name": "Lower-division: one Subject Domain sequence (8 units)",
+      "name_zh": "低年级：一条学科领域系列（8 学分）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "ECON 1",
+          "ECON 3"
+        ],
+        [
+          "COGS 14A",
+          "COGS 14B"
+        ],
+        [
+          "BILD 1",
+          "BILD 3"
+        ],
+        [
+          "POLI 5",
+          "POLI 30"
+        ],
+        [
+          "POLI 5D",
+          "POLI 30"
+        ],
+        [
+          "ECON 5",
+          "POLI 30"
+        ],
+        [
+          "POLI 5",
+          "POLI 30D"
+        ],
+        [
+          "POLI 5D",
+          "POLI 30D"
+        ],
+        [
+          "ECON 5",
+          "POLI 30D"
+        ],
+        [
+          "SOCI 60",
+          "USP 4"
+        ]
+      ],
+      "note": "Choose one two-course sequence: Business Analytics and Econometrics (ECON 1, ECON 3); Machine Learning and Artificial Intelligence (COGS 14A, COGS 14B); Science (BILD 1, BILD 3); Social Sciences I (catalog: (POLI 5 or POLI 5D or ECON 5) or (POLI 30 or POLI 30D); HDSI: (POLI 5(D) or ECON 5) and POLI 30); Social Sciences II (SOCI 60, USP 4). Courses must be within the same sequence",
+      "note_zh": "五条两课系列选一：商业分析与计量经济学（ECON 1、ECON 3）；机器学习与人工智能（COGS 14A、COGS 14B）；科学（BILD 1、BILD 3）；社会科学 I（目录写作 (POLI 5 或 POLI 5D 或 ECON 5) 或 (POLI 30 或 POLI 30D)；HDSI 写作 (POLI 5(D) 或 ECON 5) 与 POLI 30）；社会科学 II（SOCI 60、USP 4）。两门课须在同一系列内"
+    },
+    {
+      "id": "upper-core-fixed",
+      "name": "Upper-division core: required courses",
+      "name_zh": "高年级核心：必修课",
+      "type": "required",
+      "courses": [
+        "DSC 100",
+        "DSC 102",
+        "DSC 106"
+      ]
+    },
+    {
+      "id": "core-stats",
+      "name": "Upper-division core: statistics (one of)",
+      "name_zh": "高年级核心：统计（三选一）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "ECON 120A"
+        ],
+        [
+          "MATH 183"
+        ],
+        [
+          "MATH 181A"
+        ]
+      ],
+      "note": "Per HDSI, students who have completed MATH 180A should not take ECON 120A (degree-audit conflict)",
+      "note_zh": "HDSI 提示：已修 MATH 180A 者不应再修 ECON 120A（会与学位审核冲突）"
+    },
+    {
+      "id": "core-inference",
+      "name": "Upper-division core: inference (one of)",
+      "name_zh": "高年级核心：推断（二选一）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "MATH 189"
+        ],
+        [
+          "DSC 152"
+        ]
+      ]
+    },
+    {
+      "id": "core-ml1",
+      "name": "Upper-division core: machine learning I (one of)",
+      "name_zh": "高年级核心：机器学习 I（二选一）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "DSC 140A"
+        ],
+        [
+          "CSE 150A"
+        ]
+      ],
+      "note": "HDSI recommends taking either DSC 140A+B or CSE 150A+151A as a pair, not mixing DSC and CSE",
+      "note_zh": "HDSI 建议成对修 DSC 140A+B 或 CSE 150A+151A，不混搭 DSC 与 CSE"
+    },
+    {
+      "id": "core-ml2",
+      "name": "Upper-division core: machine learning II (one of)",
+      "name_zh": "高年级核心：机器学习 II（二选一）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "DSC 140B"
+        ],
+        [
+          "CSE 151A"
+        ]
+      ]
+    },
+    {
+      "id": "core-dm",
+      "name": "Upper-division core: data mining / recommender systems (one of)",
+      "name_zh": "高年级核心：数据挖掘/推荐系统（三选一）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "DSC 148"
+        ],
+        [
+          "CSE 158"
+        ],
+        [
+          "CSE 158R"
+        ]
+      ],
+      "note": "For multi-option core slots, the unchosen options may not be used for other major requirements (HDSI)",
+      "note_zh": "多选核心槽位中未选的课程不得用于其他专业要求（HDSI）"
+    },
+    {
+      "id": "senior-project",
+      "name": "Senior Project (8 units)",
+      "name_zh": "毕业设计（8 学分）",
+      "type": "required",
+      "courses": [
+        "DSC 180A",
+        "DSC 180B"
+      ]
+    },
+    {
+      "id": "electives",
+      "name": "Electives (20 units)",
+      "name_zh": "选修（20 学分）",
+      "type": "elective",
+      "count": 5,
+      "courses": [
+        "DSC 104",
+        "DSC 120",
+        "DSC 123A",
+        "DSC 123B",
+        "DSC 155",
+        "DSC 160",
+        "DSC 161",
+        "DSC 167",
+        "DSC 170",
+        "DSC 190",
+        "DSC 191",
+        "BICD 100",
+        "BIEB 174",
+        "COGS 108",
+        "COGS 109",
+        "COGS 118C",
+        "COGS 118D",
+        "COGS 120",
+        "COGS 121",
+        "COGS 180",
+        "COGS 181",
+        "COGS 189",
+        "COMM 106I",
+        "CSE 106",
+        "CSE 151B",
+        "CSE 152A",
+        "CSE 152B",
+        "CSE 156",
+        "CSE 166",
+        "CSE 170",
+        "CSE 180",
+        "ECON 120B",
+        "ECON 120C",
+        "ESYS 103",
+        "LIGN 167",
+        "MAE 124",
+        "MATH 152",
+        "MATH 173A",
+        "MATH 173B",
+        "MATH 180A",
+        "MATH 180B",
+        "MATH 180C",
+        "MATH 181A",
+        "MATH 181B",
+        "MATH 181C",
+        "MATH 181D",
+        "MATH 181E",
+        "MATH 181F",
+        "MATH 194",
+        "MGT 103",
+        "MGT 153",
+        "PHIL 174",
+        "POLI 117",
+        "POLI 170A",
+        "POLI 171",
+        "POLI 172",
+        "POLI 173",
+        "PSYC 106",
+        "SIO 109",
+        "SIO 132",
+        "SOCI 102",
+        "SOCI 103M",
+        "SOCI 108",
+        "SOCI 109",
+        "SOCI 109M",
+        "SOCI 136",
+        "SOCI 165",
+        "SOCI 171",
+        "USP 122",
+        "USP 125",
+        "USP 138",
+        "USP 153",
+        "USP 172",
+        "USP 175",
+        "USP 180"
+      ],
+      "note": "20 units (five 4-unit courses): any upper-division DSC course not used for other requirements (DSC 197, 198, 199 excluded; core-listed DSC courses are omitted from this pool per HDSI wording) or the catalog-listed courses shown; BICD 100 and BIEB 174 are listed together in the catalog. Up to 8 elective units may be satisfied by petition with upper-division courses in the student's subject domain. Cross-listed pairs (COGS 120/CSE 170, ESYS 103/MAE 124, POLI 117/SIO 109) count once",
+      "note_zh": "20 学分（五门 4 学分课）：未用于其他要求的任意高年级 DSC 课（不含 DSC 197、198、199；按 HDSI 口径，核心清单中的 DSC 课不列入此池）或目录所列课程；目录将 BICD 100 与 BIEB 174 并列。最多 8 学分可选修可经申请以学科领域内的高年级课替代。交叉列名课对（COGS 120/CSE 170、ESYS 103/MAE 124、POLI 117/SIO 109）只计一次"
+    }
+  ]
+}

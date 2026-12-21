@@ -1,0 +1,199 @@
+{
+  "campus": "UCSD",
+  "major": "Business Data Science",
+  "degree": "B.S.",
+  "department": "Halıcıoğlu Data Science Institute (HDSI) and Rady School of Management",
+  "school": "Halıcıoğlu School of Data Science and Computing",
+  "source_url": "https://catalog.ucsd.edu/curric/DSC-ug.html",
+  "checked": "2026-12-21",
+  "file": "ucsd-business-data-science.json",
+  "notes": "New selective major launching in Fall 2026 (DSC-BS-002), offered jointly by HDSI and the Rady School of Management. The major consists of 96 units: 40 lower-division (data science 16, mathematics 16, subject domain 8) and 56 upper-division (core 36, capstone 4, electives 16). All courses must be taken for a letter grade and passed with a minimum grade of C- (upper-division courses offered Pass/Not Pass only are excepted). Fall 2026 applicants select Data Science (DSC-BS-001) on the application; students admitted to the selective major are contacted in Fall 2026 and may choose Business Data Science. Transfer students must indicate the major on the UC application; students admitted in fall 2025 or later may not apply to selective majors in the summer cycle after their first year. Required transfer preparation: MATH 18, MATH 20A, MATH 20B, MATH 20C, and MGT 45 or MGT 4. Continuing-student screening courses per the General Catalog and HDSI: MATH 18 or MATH 31AH, MATH 20C or MATH 31BH, and DSC 10 (the Rady School page instead lists MGT 45 as the third screening course; this conflict is recorded as pending verification and does not affect the degree requirements encoded here from the catalog). Lower-division transfer credit for clearly equivalent courses is accepted from regionally accredited U.S. institutions and recognized foreign institutions. The one-quarter capstone (DSC 181/MGT 191) is recommended as near graduation as possible. The major may not be combined with Data Science (DSC-BS-001), CSE/ECE majors, the Business minor (RSM-MN-002), or the Data Science minor (DSC-MN-001). Source: UCSD General Catalog, Business Data Science major section (catalog.ucsd.edu/curric/DSC-ug.html), HDSI Selective Major Application page, and Rady School of Management B.S. in Business Data Science page, checked 2026-12-21.",
+  "requirements": [
+    {
+      "id": "lower-dsc",
+      "name": "Lower-division: Data Science (16 units)",
+      "name_zh": "低年级：数据科学（16 学分）",
+      "type": "required",
+      "courses": [
+        "DSC 10",
+        "DSC 20",
+        "DSC 40A",
+        "DSC 80"
+      ]
+    },
+    {
+      "id": "lower-math",
+      "name": "Lower-division: Mathematics (16 units)",
+      "name_zh": "低年级：数学（16 学分）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "MATH 18",
+          "MATH 20A",
+          "MATH 20B",
+          "MATH 20C"
+        ],
+        [
+          "MATH 18",
+          "MATH 20A",
+          "MATH 20B",
+          "MATH 31BH"
+        ],
+        [
+          "MATH 31AH",
+          "MATH 20A",
+          "MATH 20B",
+          "MATH 20C"
+        ],
+        [
+          "MATH 31AH",
+          "MATH 20A",
+          "MATH 20B",
+          "MATH 31BH"
+        ]
+      ],
+      "note": "MATH 18 or MATH 31AH; MATH 20A; MATH 20B; MATH 20C or MATH 31BH",
+      "note_zh": "MATH 18 或 MATH 31AH；MATH 20A；MATH 20B；MATH 20C 或 MATH 31BH"
+    },
+    {
+      "id": "lower-domain",
+      "name": "Lower-division: Subject Domain Courses (8 units)",
+      "name_zh": "低年级：学科领域课（8 学分）",
+      "type": "required",
+      "courses": [
+        "DSC 31",
+        "MGT 45"
+      ]
+    },
+    {
+      "id": "upper-core-fixed",
+      "name": "Upper-division core: required courses",
+      "name_zh": "高年级核心：必修课",
+      "type": "required",
+      "courses": [
+        "MATH 183",
+        "DSC 100",
+        "DSC 140A",
+        "MGT 100",
+        "MGT 160",
+        "MGT 168"
+      ]
+    },
+    {
+      "id": "core-dm",
+      "name": "Upper-division core: data mining / inference (one of)",
+      "name_zh": "高年级核心：数据挖掘/推断（二选一）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "DSC 148"
+        ],
+        [
+          "MATH 189"
+        ]
+      ]
+    },
+    {
+      "id": "core-mgt127",
+      "name": "Upper-division core: MGT 127 (one of)",
+      "name_zh": "高年级核心：MGT 127（二选一）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "MGT 127"
+        ],
+        [
+          "MGT 127R"
+        ]
+      ]
+    },
+    {
+      "id": "core-mgt180",
+      "name": "Upper-division core: MGT 180 (one of)",
+      "name_zh": "高年级核心：MGT 180（二选一）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "MGT 180"
+        ],
+        [
+          "MGT 180R"
+        ]
+      ]
+    },
+    {
+      "id": "capstone",
+      "name": "Senior Project / Capstone (4 units)",
+      "name_zh": "毕业设计（4 学分）",
+      "type": "required",
+      "courses": [],
+      "options": [
+        [
+          "DSC 181"
+        ],
+        [
+          "MGT 191"
+        ]
+      ],
+      "note": "One-quarter capstone; recommended as near graduation as possible",
+      "note_zh": "一学期毕业设计；建议尽量临近毕业时修读"
+    },
+    {
+      "id": "electives-dsc",
+      "name": "Electives: two upper-division DSC courses",
+      "name_zh": "选修：两门高年级 DSC 课",
+      "type": "elective",
+      "count": 2,
+      "courses": [
+        "DSC 102",
+        "DSC 104",
+        "DSC 106",
+        "DSC 120",
+        "DSC 123A",
+        "DSC 123B",
+        "DSC 140B",
+        "DSC 152",
+        "DSC 155",
+        "DSC 160",
+        "DSC 161",
+        "DSC 167",
+        "DSC 170",
+        "DSC 190"
+      ],
+      "note": "Any other DSC course numbered 100-170 or DSC 190 (catalog range expanded against the site course dataset; DSC 152 is catalog-named and in range). Core DSC courses (100, 140A, 148) are excluded as already required",
+      "note_zh": "DSC 100-170 编号内或 DSC 190 的其他 DSC 课（按站内课程数据集展开目录区间；DSC 152 为目录明列且在区间内）。核心 DSC 课（100、140A、148）已必修，不列入"
+    },
+    {
+      "id": "electives-mgt",
+      "name": "Electives: two upper-division MGT courses from list",
+      "name_zh": "选修：从清单选两门高年级 MGT 课",
+      "type": "elective",
+      "count": 2,
+      "courses": [
+        "MGT 104",
+        "MGT 108R",
+        "MGT 112",
+        "MGT 120",
+        "MGT 137",
+        "MGT 153",
+        "MGT 155",
+        "MGT 159T",
+        "MGT 162",
+        "MGT 162R",
+        "MGT 171",
+        "MGT 171R",
+        "MGT 172",
+        "MGT 172R",
+        "MGT 175",
+        "MGT 186",
+        "MGT 188"
+      ],
+      "note": "Catalog lists MGT 162/162R, 171/171R, 172/172R; either variant counts",
+      "note_zh": "目录写作 MGT 162/162R、171/171R、172/172R；任一版本均可"
+    }
+  ]
+}
